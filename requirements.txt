@@ -1,0 +1,11 @@
+ipykernel
+pandas
+numpy
+transformers
+nltk
+qdrant_client
+sentence_transformers
+openai
+ipywidgets
+tqdm
+python-dotenv

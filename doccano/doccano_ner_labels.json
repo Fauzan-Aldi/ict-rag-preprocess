@@ -1,0 +1,92 @@
+[
+    {
+        "text": "PERSON",
+        "suffix_key": "p",
+        "background_color": "#EF4444",
+        "text_color": "#ffffff"
+    },
+    {
+        "text": "ORG",
+        "suffix_key": "o",
+        "background_color": "#F97316",
+        "text_color": "#ffffff"
+    },
+    {
+        "text": "PRODUCT",
+        "suffix_key": "r",
+        "background_color": "#EAB308",
+        "text_color": "#ffffff"
+    },
+    {
+        "text": "ORDER_ID",
+        "suffix_key": "d",
+        "background_color": "#22C55E",
+        "text_color": "#ffffff"
+    },
+    {
+        "text": "INVOICE_ID",
+        "suffix_key": "v",
+        "background_color": "#16A34A",
+        "text_color": "#ffffff"
+    },
+    {
+        "text": "TICKET_ID",
+        "suffix_key": "t",
+        "background_color": "#059669",
+        "text_color": "#ffffff"
+    },
+    {
+        "text": "TRACKING_ID",
+        "suffix_key": "k",
+        "background_color": "#0EA5E9",
+        "text_color": "#ffffff"
+    },
+    {
+        "text": "PHONE",
+        "suffix_key": "h",
+        "background_color": "#3B82F6",
+        "text_color": "#ffffff"
+    },
+    {
+        "text": "EMAIL",
+        "suffix_key": "e",
+        "background_color": "#6366F1",
+        "text_color": "#ffffff"
+    },
+    {
+        "text": "URL",
+        "suffix_key": "u",
+        "background_color": "#4F46E5",
+        "text_color": "#ffffff"
+    },
+    {
+        "text": "ADDRESS",
+        "suffix_key": "a",
+        "background_color": "#06B6D4",
+        "text_color": "#ffffff"
+    },
+    {
+        "text": "DATE",
+        "suffix_key": "y",
+        "background_color": "#84CC16",
+        "text_color": "#ffffff"
+    },
+    {
+        "text": "TIME",
+        "suffix_key": "i",
+        "background_color": "#65A30D",
+        "text_color": "#ffffff"
+    },
+    {
+        "text": "MONEY",
+        "suffix_key": "m",
+        "background_color": "#A855F7",
+        "text_color": "#ffffff"
+    },
+    {
+        "text": "PAYMENT_METHOD",
+        "suffix_key": "z",
+        "background_color": "#DB2777",
+        "text_color": "#ffffff"
+    }
+]
